@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Biodata TKJ X</title>
+    <div class="nama-sebutan"> <span id="sebutan"></span></div>
+    <link rel="stylesheet" href="css/style3.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', monospace;
+            background: linear-gradient(120deg, #0f172a, #020617);
+            color: #e5e7eb;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0,255,255,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #22d3ee;
+        }
+
+        h2 {
+            color: #38bdf8;
+            border-bottom: 2px solid #22d3ee;
+            padding-bottom: 5px;
+        }
+
+        .profile {
+            display: flex;
+            gap: 30px;
+            
+        }
+
+        .photo {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 3px solid #22d3ee;
+            background: url('https://cdn.discordapp.com/attachments/698616712353939508/1465061306796343409/Picsart_26-01-26_03-09-51-288.png?ex=6989886b&is=698836eb&hm=da9eaf10f7366b8d8a92795aa8cdbf0e1f8ad88800cd92a8193969d8d4a5c6b1') center/cover;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 8px;
+        }
+
+        .skill {
+            background: #020617;
+            padding: 10px;
+            border-left: 4px solid #22d3ee;
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #7dd3fc;
+            font-size: 14px;
+        }
+
+        code {
+            color: #22d3ee;
+        }
+
+        .nama-sebutan {
+            color: rgb(28, 119, 255);
+            text-shadow: 0 0 10px rgb(25, 135, 253);
+            font-size: 2rem;
+            
+            
+        
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2 id="welcometext">Selamat Datang</h2>
+    <p id="Nama"></p>
+
+    <script>
+
+   const Nama = localStorage.getItem('Nama');
+   document.getElementById('Nama').innerText = Nama;
+
+</script>
+</div>
+
+<div class="container">
+    <h1>💻 BIODATA SISWA TKJ X 💻</h1>
+
+<img src="./img/iyalah.png"> 
+
+        <table>
+            <tr>
+                <td>Nama</td>
+                <td>: IKHSAN RAHMATDAVI</td>
+            </tr>
+            <tr>
+                <td>Kelas</td>
+                <td>: X TKJ</td>
+            </tr>
+            <tr>
+                <td>Sekolah</td>
+                <td>: SMK Negeri 1 KOTABARU</td>
+            </tr>
+            <tr>
+                <td>Jurusan</td>
+                <td>: Teknik Komputer dan Jaringan</td>
+            </tr>
+            <tr>
+                <td>Hobi</td>
+                <td>: Menembak, cosplay, komputer</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2>📡 Tentang Saya</h2>
+    <p>
+        Saya adalah siswa SMK jurusan <code>Teknik Komputer dan Jaringan</code>.
+        Saya belajar tentang jaringan komputer, server, routing, switching,
+        serta dasar pemrograman web.
+    </p>
+
+    <h2>⚙ Skill TKJ</h2>
+    <div class="skill">✔ Instalasi Windows & Linux</div>
+    <div class="skill">✔ Crimping Kabel LAN</div>
+    <div class="skill">✔ Konfigurasi IP Address</div>
+    <div class="skill">✔ Dasar HTML & CSS</div>
+    <div class="skill">✔ Codingan Basic</div>
+
+    <h2>PESAN PENTING!</h2>
+    <p>
+        <code>"Terpaksa pakai bantuan ai karena waktu tidak sempat,meskipun begitu saya sudah berusaha dan menyelesaikannya,insyaallah sudah sedikit mengerti."</code>
+    </p>
+
+    <footer>
+        © 2026 | Web Biodata TKJ X | Created by IKHSAN RAHMATDAVI
+    </footer>
+</div>
+
+</body>
+</html>

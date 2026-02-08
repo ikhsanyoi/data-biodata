@@ -1,0 +1,50 @@
+ <!DOCTYPE html>
+ <html lang="id">
+
+ <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Selamat datang!</title>
+    <link rel="stylesheet" href="css/style.css">
+ </head>
+
+ <body>
+    <form id="form">
+    <div class="wrapper">
+        
+            <h1>Siapa Namamu?</h1>
+            <div class="input-box">
+                <input id="Nama" type="text" placeholder="Nama"
+                required>
+            </div>  
+                     
+    <button type="submit" class="btn">ini saya</button>
+
+        </form>
+
+        <script>
+             const form = document.getElementById('form');
+             const Nama = document.getElementById('Nama')
+            
+             form.addEventListener('submit', function(e) {
+                e.preventDefault();
+            
+             const NamaValue = Nama.value;
+            
+             localStorage.setItem('Nama', NamaValue);
+            
+             window.location.href="bio.html";
+
+             })
+         </script>
+
+   </body> 
+    <footer>
+        <p>Dibuat oleh &#169;2026. IKHSAN RAHMATDAVI X TKJ</p>
+    </footer>    
+       
+   
+ </html>
+  <footer>
+   

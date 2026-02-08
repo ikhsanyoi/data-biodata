@@ -1,0 +1,20 @@
+
+h2 {
+    text-align: center;
+
+}
+
+#Nama {
+    color: #38bdf8;
+ padding-bottom: 5px;
+ text-align: center;
+ font-size: 30px;
+}
+
+.container img {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 10px auto;
+}
